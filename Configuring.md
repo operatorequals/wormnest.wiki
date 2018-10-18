@@ -1,16 +1,22 @@
 Configuration of *Wormnest* is done by *Environment Variables*, meaning that the configuration can be written to a file, and sourced before the execution.
 
-## Example:
-### wormnest.conf
+## Example Configuration:
+### `wormnest.conf`
 ```bash
 ALIAS_DIGITS_MAX=12
 MANAGE_URL_DIR="00001112managedir"
 EXPIRED=redir
 REDIRECT_URL="https://google.com"
 ```
+### Running with a configuration:
 
+```bash
+source wormnest.conf
+python3 app.py
+```
+----
 
-The *Environment Variables* are explained below:
+## The *Environment Variables* 
 ### `IP`
 This can be either `127.0.0.1`, the IP address of some particular network interface, or `0.0.0.0` for all interfaces. 
 
