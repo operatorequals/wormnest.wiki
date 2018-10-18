@@ -1,4 +1,14 @@
-Configuration of Wormnest is done by *Environment Variables*, meaning that the configuration can be written to a file, and sourced before the execution.
+Configuration of *Wormnest* is done by *Environment Variables*, meaning that the configuration can be written to a file, and sourced before the execution.
+
+## Example:
+### wormnest.conf
+```bash
+ALIAS_DIGITS_MAX=12
+MANAGE_URL_DIR="00001112managedir"
+EXPIRED=redir
+REDIRECT_URL="https://google.com"
+```
+
 
 The *Environment Variables* are explained below:
 ### `IP`
