@@ -1,4 +1,4 @@
-*Wormnest* is mainly to focused refine the features of the below 3 buttons of *Cobalt Strike*:
+*Wormnest* is mainly focused to refine the features of the below 3 buttons of *Cobalt Strike*:
 ![](https://github.com/operatorequals/wormnest/raw/wiki/cobaltstrike_screenshot.png)
 
 It is also designed and developed with [bluescreenofjeff's blog](https://bluescreenofjeff.com/) in mind. And specifically, it tries to implement ideas taken directly from the below blog posts:
