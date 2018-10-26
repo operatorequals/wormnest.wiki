@@ -53,6 +53,12 @@ If an expired URL alias is used. Values: [`redir`|`abort`]
 
 Defaults to `abort`.
 
+
+### `BLACKLISTED`
+If the IP address of the request is not in the list of the accepted IP network ranges (see `IP_WHITELIST`). Values: [`redir`|`abort`]
+
+Defaults to `abort`.
+
 * `redir`: will redirect the client to `REDIRECT_URL` using an `HTTP Response Code` of 302
 * `abort`: will serve an `HTTP 404 Not Found` error page
 
@@ -75,6 +81,11 @@ Defaults to `True`
 Logs lines like "/MANAGE_URL_DIR PORT DATE" for every execution. This is mostly to keep track of the `MANAGE_URL_DIR`,  in case it is randomized.
 
 Defaults to `wormnest.mgmt_route.txt`
+
+### `IP_WHITELIST`
+A list of IP address ranges that will be allowed to access the URL aliases of *Wormnest*.
+
+Defaults to `0.0.0.0/0` - all IP addresses
 
 ### `DEFAULT_PATHS_FILE`
 A JSON file containing URL aliases that will be used as defaults. They are registered without the file existence check.
