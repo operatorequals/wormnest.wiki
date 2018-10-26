@@ -85,6 +85,8 @@ Defaults to `wormnest.mgmt_route.txt`
 ### `IP_WHITELIST`
 A list of IP address ranges that will be allowed to access the URL aliases of *Wormnest*.
 
+Example: `IP_WHITELIST="127.0.0.1/8,192.168.4.1/24"` - only localhost and the local network `192.168.4.1/24` (notice the lack of spaces "` `" after the comma "`,`").
+
 Defaults to `0.0.0.0/0` - all IP addresses
 
 ### `DEFAULT_PATHS_FILE`
