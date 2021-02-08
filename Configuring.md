@@ -100,6 +100,8 @@ Defaults to `""` - No blacklisted IP addresses by default
 ### `IP_GEOLOCATION_BLACKLIST`
 A list of places (country names, cities, regions) separated by comma "`,`". If *Wormnest* aliases are accessed through an IP address that its geolocation matches to any of the listed names, the `BLACKLISTED` behaviour will be triggered.
 
+Defaults to `""` - No blacklisted Geolocations by default
+
 
 ### `DEFAULT_PATHS_FILE`
 A JSON file containing URL aliases that will be used as defaults. They are registered without the file existence check.
