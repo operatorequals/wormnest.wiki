@@ -98,7 +98,9 @@ Same syntax with `IP_WHITELIST`.
 Defaults to `""` - No blacklisted IP addresses by default
 
 ### `IP_GEOLOCATION_BLACKLIST`
-A list of places (country names, cities, regions) separated by comma "`,`". If *Wormnest* aliases are accessed through an IP address that its geolocation matches to any of the listed names, the `BLACKLISTED` behaviour will be triggered.
+A list of places (country names/codes, cities, regions) separated by comma "`,`" and case-insensitive. If *Wormnest* aliases are accessed through an IP address that its geolocation matches to any of the listed names, the `BLACKLISTED` behaviour will be triggered.
+
+Example: `IP_GEOLOCATION_BLACKLIST="CN,New York,Atlanta,Greece"` - China, Greece, New York and Atlanta will not get any payloads.
 
 Defaults to `""` - No blacklisted Geolocations by default
 
