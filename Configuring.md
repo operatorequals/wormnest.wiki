@@ -55,7 +55,7 @@ Defaults to `abort`.
 
 
 ### `BLACKLISTED`
-If the IP address of the request is not in the list of the accepted IP network ranges (see `IP_WHITELIST`). Values: [`redir`|`abort`]
+If the IP address of the request is not in the list of the accepted IP network ranges (see `IP_WHITELIST` and `IP_BLACKLIST`). Values: [`redir`|`abort`]
 
 Defaults to `abort`.
 
@@ -83,11 +83,19 @@ Logs lines like "/MANAGE_URL_DIR PORT DATE" for every execution. This is mostly 
 Defaults to `wormnest.mgmt_route.txt`
 
 ### `IP_WHITELIST`
-A list of IP address ranges that will be allowed to access the URL aliases of *Wormnest*.
+A list of IP address ranges that will be allowed to access the URL aliases of *Wormnest*. The attack target scope can be set here to avoid domain blacklisting (deny access to various sandboxes like [VirusTotal](http://virustotal.com/), etc).
 
 Example: `IP_WHITELIST="127.0.0.1/8,192.168.4.1/24"` - only localhost and the local network `192.168.4.1/24` (notice the lack of spaces "` `" after the comma "`,`").
 
 Defaults to `0.0.0.0/0` - all IP addresses
+
+### `IP_BLACKLIST`
+A list of IP address ranges that will explicitly NOT be allowed to access the URL aliases of *Wormnest* (even if they exist in the `IP_WHITELIST`). Useful for excluding IP ranges of Security Operation Centers (SOCs), or known sandboxes set on the target's premises.
+
+Example: `IP_BLACKLIST="192.168.4.5/32"` - the local network address `192.168.4.5` will not get any payloads.
+Same syntax with `IP_WHITELIST`.
+
+Defaults to `""` - No blacklisted IP addresses by default
 
 ### `DEFAULT_PATHS_FILE`
 A JSON file containing URL aliases that will be used as defaults. They are registered without the file existence check.
